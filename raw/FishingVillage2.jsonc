@@ -1,0 +1,828 @@
+{
+    "DT_ItemShopCreateData": {
+		"Volcano_Shop_2": {
+			"productDataArray": {
+				"Action": "Clear",
+				"Items": [
+{
+  "StaticItemId": "Berries",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "Baked_Berries",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "Mushroom",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "BakedMushroom",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MarinatedMushrooms",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "Egg",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "FriedEggs",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "Omelet",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "Milk",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "HotMilk",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "JamBun",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "Wheat",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "Carrot",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "Flour",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "Sweet",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_Espresso",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 75,
+  "ProductNum": 1,
+  "Stock": 0
+},
+
+{
+  "StaticItemId": "MOD_CoffeeBeans",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 15,
+  "ProductNum": 1,
+  "Stock": 15
+},
+{
+  "StaticItemId": "MOD_HotCoffee",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 45,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "Pan",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "Grape",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 20,
+  "ProductNum": 1,
+  "Stock": 50
+},
+{
+  "StaticItemId": "Hop",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 25,
+  "ProductNum": 1,
+  "Stock": 50
+},
+{
+  "StaticItemId": "Pancake",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "Cake",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "Honey",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "Stew",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MushroomSoup",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "Salad",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "GrilledMeat",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "BakedMeat_Kelpie",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "BakedMeat_SheepBall",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "BakedMeat_Eagle",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "BakedMeat_ChickenPal",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "BakedMeat_Deer",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "BakedMeat_IceDeer",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "BakedMeat_BerryGoat",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "BakedMeat_Boar",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "Hamburger",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "Pizza",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "Carbonara",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_CinnamonBun",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 45,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_BoiledEgg",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_BerryGranolaBar",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_PanSearedLamball",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_GrilledChikipiDrumsticks",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_BoiledPotatoes",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_BakedPotato",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_MushroomSkewers",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_GloopieSkewers",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_DumudOnigiri",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_OnionBlossom",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_RoastedTomato",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_SteamedRice",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_GrilledChikipiSalad",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_BerryCobbler",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_BerrySmoothie",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_MozzarinaStew",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_GaleclawFriedRice",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_OnionRings",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_GloopieCalamari",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_Sashimi",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_MammorestPotatoCroquettes",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_TomatoSoup",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_FishAndChips",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_MunchillTacos",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_RushoarChopsAndMash",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_BerryPie",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_GrilledChikipiSandwich",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_GaleclawNoodleSoup",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_MacAndCheese",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_EithyrdeerSausageAndRice",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_LamballShephardsPie",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_SpaghettiAndMeatballs",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_PalpagosOkonomiyaki",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_PaliforniaRoll",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_RushoarChashuRamen",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_MozzarinaSteakSub",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_CheesyBroncherryEmpanada",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_ToastedMammorestRavioli",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_MozzarinaBurgerDeluxe",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_FriedChikipiSandwich",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_MozzarinaWellington",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_DumudScampi",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_BaconWrappedKelpsea",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_HoneyGlazedRackOfLamball",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_BerryCheesecake",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_RushoarKatsuCurry",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+{
+  "StaticItemId": "MOD_ChikipiTeriyakiAndRice",
+  "ProductType": "EPalItemShopProductType::Normal",
+  "OverridePrice": 0,
+  "ProductNum": 1,
+  "Stock": 0
+},
+            //Bait
+            {
+              "StaticItemId": "FishingBait_1",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 50,
+              "ProductNum": 1,
+              "Stock": 50
+            },
+            {
+              "StaticItemId": "FishingBait_2",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 145,
+              "ProductNum": 1,
+              "Stock": 30
+            },
+            {
+              "StaticItemId": "FishingBait_3_A",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 720,
+              "ProductNum": 1,
+              "Stock": 15
+            },
+            // Keys
+            {
+              "StaticItemId": "TreasureBoxKey01",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 750,
+              "ProductNum": 1,
+              "Stock": 10
+            },
+            {
+              "StaticItemId": "TreasureBoxKey02",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 1250,
+              "ProductNum": 1,
+              "Stock": 5
+            },
+            {
+              "StaticItemId": "TreasureBoxKey03",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 1750,
+              "ProductNum": 1,
+              "Stock": 3
+            },
+            {
+              "StaticItemId": "TreasureMap01",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 6250,
+              "ProductNum": 1,
+              "Stock": 2
+            },
+            {
+              "StaticItemId": "TreasureMap02",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 6250,
+              "ProductNum": 1,
+              "Stock": 2
+            },
+            {
+              "StaticItemId": "TreasureMap03",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 6250,
+              "ProductNum": 1,
+              "Stock": 2
+            },
+            {
+              "StaticItemId": "TreasureMap04",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 12650,
+              "ProductNum": 1,
+              "Stock": 2
+            },
+            {
+              "StaticItemId": "TreasureMap05",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 20650,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+            // Pal Souls
+            {
+              "StaticItemId": "PalUpgradeStone",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 950,
+              "ProductNum": 1,
+              "Stock": 25
+            },
+            {
+              "StaticItemId": "PalUpgradeStone2",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 1600,
+              "ProductNum": 1,
+              "Stock": 12
+            },
+            {
+              "StaticItemId": "PalUpgradeStone3",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 2350,
+              "ProductNum": 1,
+              "Stock": 6
+            },
+            {
+              "StaticItemId": "PalUpgradeStone4",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 3299,
+              "ProductNum": 1,
+              "Stock": 3
+            },
+            {
+              "StaticItemId": "PredatorCrystal",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 25000,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+            {
+              "StaticItemId": "AncientParts2",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 42000,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+            // Pal Spheres
+            {
+              "StaticItemId": "PalSphere",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 120,
+              "ProductNum": 1,
+              "Stock": 100
+            },
+            {
+              "StaticItemId": "PalSphere_Mega",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 450,
+              "ProductNum": 1,
+              "Stock": 75
+            },
+            {
+              "StaticItemId": "PalSphere_Giga",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 800,
+              "ProductNum": 1,
+              "Stock": 50
+            },
+            {
+              "StaticItemId": "PalSphere_Tera",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 1249,
+              "ProductNum": 1,
+              "Stock": 25
+            },
+            {
+              "StaticItemId": "PalSphere_Master",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 2499,
+              "ProductNum": 1,
+              "Stock": 15
+            },
+            {
+              "StaticItemId": "PalSphere_Legend",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 4999,
+              "ProductNum": 1,
+              "Stock": 10
+            },
+            {
+              "StaticItemId": "PalSphere_Ultimate",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 12499,
+              "ProductNum": 1,
+              "Stock": 5
+            },
+            {
+              "StaticItemId": "PalSphere_Exotic",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 15999,
+              "ProductNum": 1,
+              "Stock": 3
+            },
+            //Gems
+            {
+              "StaticItemId": "Ruby",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 2250,
+              "ProductNum": 1,
+              "Stock": 2
+            },
+            {
+              "StaticItemId": "Sapphire",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 3250,
+              "ProductNum": 1,
+              "Stock": 2
+            },
+            {
+              "StaticItemId": "Eemerald",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 4500,
+              "ProductNum": 1,
+              "Stock": 2
+            },
+            {
+              "StaticItemId": "Diamond",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 8750,
+              "ProductNum": 1,
+              "Stock": 1
+            }
+		]}
+		}
+	}
+}

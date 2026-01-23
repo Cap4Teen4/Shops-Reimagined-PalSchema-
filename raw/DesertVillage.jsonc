@@ -1,0 +1,477 @@
+{
+    "DT_ItemShopCreateData": {
+        "Desert_Shop_1": {
+			"productDataArray": {
+				"Action": "Clear",
+				"Items": [
+{
+              "StaticItemId": "Herbs",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 280,
+              "ProductNum": 1,
+              "Stock": 15
+            },
+            {
+              "StaticItemId": "Medicines",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 750,
+              "ProductNum": 1,
+              "Stock": 10
+            },
+            {
+              "StaticItemId": "LuxuryMedicines",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 999,
+              "ProductNum": 1,
+              "Stock": 5
+            },
+            {
+              "StaticItemId": "PalRevive",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 3999,
+              "ProductNum": 1,
+              "Stock": 3
+            },
+            {
+              "StaticItemId": "Potion_Low",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 299,
+              "ProductNum": 1,
+              "Stock": 10
+            },
+            {
+              "StaticItemId": "Potion",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 699,
+              "ProductNum": 1,
+              "Stock": 5
+            },
+            {
+              "StaticItemId": "Potion_High",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 999,
+              "ProductNum": 1,
+              "Stock": 3
+            },
+            {
+              "StaticItemId": "PalHealingGrenade",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 1200,
+              "ProductNum": 1,
+              "Stock": 5
+            },
+					{
+					"StaticItemId": "MindControlDrug",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 0,
+					"ProductNum": 1,
+					"Stock": 5
+					},
+					            {
+              "StaticItemId": "Sulfur",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 220,
+              "ProductNum": 1,
+              "Stock": 50
+            },
+            {
+              "StaticItemId": "Quartz",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 2850,
+              "ProductNum": 1,
+              "Stock": 10
+            },
+            {
+              "StaticItemId": "Sapphire",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 3250,
+              "ProductNum": 1,
+              "Stock": 2
+            },
+            {
+              "StaticItemId": "Eemerald",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 4500,
+              "ProductNum": 1,
+              "Stock": 2
+            },
+					{
+					"StaticItemId": "Glider_Tera",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 35000,
+					"ProductNum": 1,
+					"Stock": 1
+					},
+					{
+					"StaticItemId": "HeadEquip041",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 20000,
+					"ProductNum": 1,
+					"Stock": 1
+					},
+					                        {
+              "StaticItemId": "FragGrenade_Fire",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 900,
+              "ProductNum": 1,
+              "Stock": 20
+            },
+            {
+              "StaticItemId": "FragGrenade_Ice",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 850,
+              "ProductNum": 1,
+              "Stock": 10
+            },
+            {
+              "StaticItemId": "FragGrenade_Elec",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 950,
+              "ProductNum": 1,
+              "Stock": 5
+            },
+					           {
+              "StaticItemId": "HandGun_Default_3",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 21050,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+            {
+              "StaticItemId": "AssaultRifle_Default3",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 31500,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+					{
+					"StaticItemId": "HandGun_Default",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 9500,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "SingleShotRifle",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 12200,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "DoubleBarrelShotgun",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 5200,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "SemiAutoRifle",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 17000,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "AssaultRifle_Default1",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 12400,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+                    {
+					"StaticItemId": "Homeward",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 0,
+					"ProductNum": 1,
+					"Stock": 2
+					},
+					{
+					"StaticItemId": "RoughBullet",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 0,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "HandgunBullet",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 0,
+					"ProductNum": 1,
+					"Stock": 100
+					},
+					{
+					"StaticItemId": "RifleBullet",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 0,
+					"ProductNum": 1,
+					"Stock": 100
+					},
+					{
+					"StaticItemId": "ShotgunBullet",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 0,
+					"ProductNum": 1,
+					"Stock": 100
+					},
+					{
+					"StaticItemId": "AssaultRifleBullet",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 0,
+					"ProductNum": 1,
+					"Stock": 100
+					},
+					{
+					"StaticItemId": "GrapplingGun4",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 24000,
+					"ProductNum": 1,
+					"Stock": 2
+					},
+					            {
+              "StaticItemId": "Blueprint_YakushimaLantern001_4",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 20000,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+			            // Pal Spheres
+            {
+              "StaticItemId": "PalSphere",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 120,
+              "ProductNum": 1,
+              "Stock": 100
+            },
+
+            {
+              "StaticItemId": "PalSphere_Giga",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 800,
+              "ProductNum": 1,
+              "Stock": 50
+            },
+            {
+              "StaticItemId": "PalSphere_Tera",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 1249,
+              "ProductNum": 1,
+              "Stock": 25
+            },
+
+            {
+              "StaticItemId": "PalSphere_Legend",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 4999,
+              "ProductNum": 1,
+              "Stock": 10
+            },
+            {
+              "StaticItemId": "PalSphere_Ultimate",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 12499,
+              "ProductNum": 1,
+              "Stock": 5
+            },
+
+					{
+					"StaticItemId": "Accessory_DarkResist_1",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 0,
+					"ProductNum": 1,
+					"Stock": 1
+					},
+					{
+					"StaticItemId": "Accessory_IceResist_1",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 0,
+					"ProductNum": 1,
+					"Stock": 1
+					},
+					{
+					"StaticItemId": "Accessory_EarthResist_1",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 0,
+					"ProductNum": 1,
+					"Stock": 1
+					},
+					{
+					"StaticItemId": "Accessory_FireResist_1",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 0,
+					"ProductNum": 1,
+					"Stock": 1
+					},
+					{
+					"StaticItemId": "Accessory_AquaResist_1",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 0,
+					"ProductNum": 1,
+					"Stock": 1
+					},
+					{
+					"StaticItemId": "Accessory_ThunderResist_1",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 0,
+					"ProductNum": 1,
+					"Stock": 1
+					},
+					{
+					"StaticItemId": "Accessory_LeafResist_1",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 0,
+					"ProductNum": 1,
+					"Stock": 1
+					},
+					{
+					"StaticItemId": "Accessory_NormalResist_1",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 0,
+					"ProductNum": 1,
+					"Stock": 1
+					},
+					{
+					"StaticItemId": "Accessory_HeatResist_1",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 3000,
+					"ProductNum": 1,
+					"Stock": 1
+					},
+					{
+					"StaticItemId": "Accessory_CoolResist_1",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 3000,
+					"ProductNum": 1,
+					"Stock": 2
+					},
+            {
+              "StaticItemId": "Head002",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 49999,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+            {
+              "StaticItemId": "Head001",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 99999,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+					{
+					"StaticItemId": "Head006_5",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 2000,
+					"ProductNum": 1,
+					"Stock": 2
+					},
+					{
+					"StaticItemId": "Head010_5",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 2000,
+					"ProductNum": 1,
+					"Stock": 2
+					},
+					{
+					"StaticItemId": "HeadEquip026",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 200,
+					"ProductNum": 1,
+					"Stock": 2
+					},
+					{
+					"StaticItemId": "HeadEquip031",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 200,
+					"ProductNum": 1,
+					"Stock": 2
+					},
+					{
+					"StaticItemId": "HeadEquip032",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 200,
+					"ProductNum": 1,
+					"Stock": 2
+					},
+            {
+              "StaticItemId": "WorkSuitability_AddTicket_EmitFlame",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 7400,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+            {
+              "StaticItemId": "WorkSuitability_AddTicket_GenerateElectricity",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 6000,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+            {
+              "StaticItemId": "WorkSuitability_AddTicket_Mining",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 6700,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+            {
+              "StaticItemId": "WorkSuitability_AddTicket_Handcraft",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 7400,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+            {
+              "StaticItemId": "WorkSuitability_AddTicket_Transport",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 6100,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+            {
+              "StaticItemId": "WorkSuitability_AddTicket_ProductMedicine",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 7800,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+            {
+              "StaticItemId": "WorkSuitability_AddTicket_Watering",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 6500,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+            {
+              "StaticItemId": "WorkSuitability_AddTicket_Seeding",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 5300,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+            {
+              "StaticItemId": "WorkSuitability_AddTicket_Collection",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 6000,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+            {
+              "StaticItemId": "WorkSuitability_AddTicket_Deforest",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 4800,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+            {
+              "StaticItemId": "WorkSuitability_AddTicket_Cool",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 3600,
+              "ProductNum": 1,
+              "Stock": 1
+            }
+				]
+			}
+		}
+	}
+}

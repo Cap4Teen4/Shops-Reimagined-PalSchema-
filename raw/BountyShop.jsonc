@@ -1,0 +1,193 @@
+{
+    "DT_ItemShopCreateData": {
+		"Bounty_Shop_1": {
+			"productDataArray": {
+				"Action": "Clear",
+				"Items": [
+					{
+					"StaticItemId": "Money",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 1,
+					"ProductNum": 5000,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "AncientParts3",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 1,
+					"ProductNum": 3,
+					"Stock": 0
+					},
+                    {
+					"StaticItemId": "PalGenderReverse",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 2,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "TechnologyBook_G1",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 5,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "Poppy",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 5,
+					"ProductNum": 10,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "DogCoin",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 10,
+					"ProductNum": 70,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "Fruit_hp_01",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 70,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "Fruit_attack_01",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 70,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "Fruit__defense_01",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 70,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "Potion_Extreme",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 5,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "PalRevive",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 10,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "Rankup_1",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 30,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "Rankup_2",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 50,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "Rankup_3",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 90,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "Rankup_4",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 130,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "StatusPointResetSan",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 55,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "PalSummon_NightLady",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 5,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "PalSummon_NightLady_Dark",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 10,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "PalSummon_NightLady_Dark_2",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 20,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "PalSummon_KingBahamut_Dragon",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 10,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "PalSummon_KingBahamut_Dragon_2",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 20,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "PalSummon_DarkMechaDragon",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 10,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "PalSummon_DarkMechaDragon_2",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 20,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+					{
+					"StaticItemId": "Shield_04",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 100,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+                    {
+                    "StaticItemId": "Head002",
+                    "ProductType": "EPalItemShopProductType::Normal",
+                    "OverridePrice": 150,
+                    "ProductNum": 1,
+                    "Stock": 2
+                    },
+                    {
+                    "StaticItemId": "Head001",
+                    "ProductType": "EPalItemShopProductType::Normal",
+                    "OverridePrice": 250,
+                    "ProductNum": 1,
+                    "Stock": 2
+                    }
+				]
+			}
+		}
+	}
+}

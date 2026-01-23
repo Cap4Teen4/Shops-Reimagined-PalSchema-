@@ -1,0 +1,182 @@
+{
+    "DT_ItemShopCreateData": {
+		"Wander_Shop_1": {
+			"productDataArray": {
+				"Action": "Clear",
+				"Items": [
+            {
+              "StaticItemId": "PalHealingGrenade",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 1200,
+              "ProductNum": 1,
+              "Stock": 5
+            },
+            {
+              "StaticItemId": "BattleTicket",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 750,
+              "ProductNum": 1,
+              "Stock": 2
+            },
+            {
+              "StaticItemId": "FishingBait_1",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 50,
+              "ProductNum": 1,
+              "Stock": 50
+            },
+            {
+              "StaticItemId": "FishingBait_2",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 145,
+              "ProductNum": 1,
+              "Stock": 30
+            },
+            {
+              "StaticItemId": "FishingBait_3_A",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 720,
+              "ProductNum": 1,
+              "Stock": 15
+            },
+            {
+              "StaticItemId": "TreasureBoxKey01",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 750,
+              "ProductNum": 1,
+              "Stock": 10
+            },
+            {
+              "StaticItemId": "TreasureBoxKey02",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 1250,
+              "ProductNum": 1,
+              "Stock": 5
+            },
+                        {
+              "StaticItemId": "TreasureMap01",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 1250,
+              "ProductNum": 1,
+              "Stock": 5
+            },
+            {
+              "StaticItemId": "TreasureMap02",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 3250,
+              "ProductNum": 1,
+              "Stock": 3
+            },
+            // Pal Spheres
+            {
+              "StaticItemId": "PalSphere_Mega",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 450,
+              "ProductNum": 1,
+              "Stock": 75
+            },
+
+            {
+              "StaticItemId": "PalSphere_Tera",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 1249,
+              "ProductNum": 1,
+              "Stock": 25
+            },
+            {
+              "StaticItemId": "PalSphere_Master",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 2499,
+              "ProductNum": 1,
+              "Stock": 15
+            },
+
+            {
+              "StaticItemId": "LvUP_01",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 12750,
+              "ProductNum": 1,
+              "Stock": 4
+            },
+                        {
+              "StaticItemId": "Ruby",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 2250,
+              "ProductNum": 1,
+              "Stock": 2
+            },
+            {
+              "StaticItemId": "Sapphire",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 3250,
+              "ProductNum": 1,
+              "Stock": 2
+            },
+            {
+              "StaticItemId": "FragGrenade_Fire",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 900,
+              "ProductNum": 1,
+              "Stock": 20
+            },
+            {
+              "StaticItemId": "FragGrenade_Ice",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 850,
+              "ProductNum": 1,
+              "Stock": 10
+            },
+            {
+              "StaticItemId": "FragGrenade_Elec",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 950,
+              "ProductNum": 1,
+              "Stock": 5
+            },
+
+            {
+              "StaticItemId": "HandgunBullet",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 30,
+              "ProductNum": 1,
+              "Stock": 250
+            },
+            {
+              "StaticItemId": "RifleBullet",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 45,
+              "ProductNum": 1,
+              "Stock": 250
+            },
+            {
+              "StaticItemId": "AssaultRifleBullet",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 60,
+              "ProductNum": 1,
+              "Stock": 250
+            },
+            {
+              "StaticItemId": "MagnumBullet",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 160,
+              "ProductNum": 1,
+              "Stock": 250
+            },
+            {
+              "StaticItemId": "MachingunBullet",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 180,
+              "ProductNum": 1,
+              "Stock": 250
+            },
+            {
+              "StaticItemId": "GatlingBullet",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 1300,
+              "ProductNum": 1,
+              "Stock": 250
+            }
+			]}
+	    }
+    }
+}

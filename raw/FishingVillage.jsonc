@@ -1,0 +1,293 @@
+{
+    "DT_ItemShopCreateData": {
+		"Volcano_Shop_1": {
+			"productDataArray": {
+				"Action": "Clear",
+				"Items": [
+          // Medicals
+            {
+              "StaticItemId": "Herbs",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 280,
+              "ProductNum": 1,
+              "Stock": 15
+            },
+            {
+              "StaticItemId": "Medicines",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 750,
+              "ProductNum": 1,
+              "Stock": 10
+            },
+            {
+              "StaticItemId": "LuxuryMedicines",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 999,
+              "ProductNum": 1,
+              "Stock": 5
+            },
+            {
+              "StaticItemId": "PalRevive",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 3999,
+              "ProductNum": 1,
+              "Stock": 3
+            },
+            {
+              "StaticItemId": "Potion_Low",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 299,
+              "ProductNum": 1,
+              "Stock": 10
+            },
+            {
+              "StaticItemId": "Potion",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 699,
+              "ProductNum": 1,
+              "Stock": 5
+            },
+            {
+              "StaticItemId": "Potion_High",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 999,
+              "ProductNum": 1,
+              "Stock": 3
+            },
+            {
+              "StaticItemId": "PalHealingGrenade",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 1200,
+              "ProductNum": 1,
+              "Stock": 5
+            },
+                      {
+              "StaticItemId": "DogCoin",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 1750,
+              "ProductNum": 1,
+              "Stock": 0
+            },
+                        {
+              "StaticItemId": "BattleTicket",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 750,
+              "ProductNum": 1,
+              "Stock": 2
+            },
+					{
+					"StaticItemId": "Cement",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 500,
+					"ProductNum": 1,
+					"Stock": 15
+					},
+					{
+					"StaticItemId": "MachineParts",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 900,
+					"ProductNum": 1,
+					"Stock": 2
+					},
+					{
+					"StaticItemId": "CarbonFiber",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 600,
+					"ProductNum": 1,
+					"Stock": 10
+					},
+
+                        {
+              "StaticItemId": "FragGrenade_Fire",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 900,
+              "ProductNum": 1,
+              "Stock": 20
+            },
+            {
+              "StaticItemId": "FragGrenade_Ice",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 850,
+              "ProductNum": 1,
+              "Stock": 10
+            },
+            {
+              "StaticItemId": "FragGrenade_Elec",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 950,
+              "ProductNum": 1,
+              "Stock": 5
+            },
+
+            {
+              "StaticItemId": "HandgunBullet",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 30,
+              "ProductNum": 1,
+              "Stock": 250
+            },
+            {
+              "StaticItemId": "RifleBullet",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 45,
+              "ProductNum": 1,
+              "Stock": 250
+            },
+            {
+              "StaticItemId": "AssaultRifleBullet",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 60,
+              "ProductNum": 1,
+              "Stock": 250
+            },
+            {
+              "StaticItemId": "MagnumBullet",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 160,
+              "ProductNum": 1,
+              "Stock": 250
+            },
+            {
+              "StaticItemId": "GatlingBullet",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 1300,
+              "ProductNum": 1,
+              "Stock": 250
+            },
+            {
+              "StaticItemId": "CrudeOil",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 185,
+              "ProductNum": 1,
+              "Stock": 50
+            },
+            {
+              "StaticItemId": "CopperOre",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 120,
+              "ProductNum": 1,
+              "Stock": 50
+            },
+            {
+              "StaticItemId": "Coal",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 180,
+              "ProductNum": 1,
+              "Stock": 50
+            },
+            {
+              "StaticItemId": "Sulfur",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 220,
+              "ProductNum": 1,
+              "Stock": 50
+            },
+            {
+              "StaticItemId": "Quartz",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 2850,
+              "ProductNum": 1,
+              "Stock": 10
+            },
+            {
+              "StaticItemId": "Sapphire",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 3250,
+              "ProductNum": 1,
+              "Stock": 2
+            },
+            {
+              "StaticItemId": "Eemerald",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 4500,
+              "ProductNum": 1,
+              "Stock": 2
+            },
+            {
+              "StaticItemId": "NightStone",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 1250,
+              "ProductNum": 1,
+              "Stock": 25
+            },
+                        {
+              "StaticItemId": "PalCrystal_Ex",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 3000,
+              "ProductNum": 1,
+              "Stock": 2
+            },
+            					{
+					"StaticItemId": "CompoundBow",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 5000,
+					"ProductNum": 1,
+					"Stock": 0
+					},
+                      {
+              "StaticItemId": "HandGun_Default_5",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 26000,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+            {
+              "StaticItemId": "AssaultRifle_Default5",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 31000,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+            {
+              "StaticItemId": "Katana",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 8500,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+                    {
+					"StaticItemId": "SphereModule_Sniper",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 15900,
+					"ProductNum": 1,
+					"Stock": 2
+					},
+          {
+					"StaticItemId": "Accessory_HeatColdResist_3",
+					"ProductType": "EPalItemShopProductType::Normal",
+					"OverridePrice": 37500,
+					"ProductNum": 1,
+					"Stock": 2
+					},
+            {
+              "StaticItemId": "PredatorCrystal",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 25000,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+            {
+              "StaticItemId": "Head002",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 49999,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+            {
+              "StaticItemId": "Head001",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 99999,
+              "ProductNum": 1,
+              "Stock": 1
+            },
+            {
+              "StaticItemId": "Blueprint_YakushimaLantern001_3",
+              "ProductType": "EPalItemShopProductType::Normal",
+              "OverridePrice": 15000,
+              "ProductNum": 1,
+              "Stock": 1
+            }
+		]}
+		}
+	}
+}
